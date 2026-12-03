@@ -22,7 +22,7 @@ const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 const IMAGE = `${SITE_URL}/og-image.png`;
 const IMAGE_ALT = 'Tecni Full Gas — reparación y mantenimiento de gas a domicilio en Medellín';
-const HOME_TITLE = 'Reparación de gas doméstico en Medellín | Tecni Full Gas';
+const HOME_TITLE = 'Técnico de gas a domicilio en Medellín | Tecni Full Gas';
 const HOME_DESCRIPTION =
   'Reparación y mantenimiento de calentadores y estufas de gas a domicilio en Medellín y el área metropolitana. Atendemos cualquier marca. Consulta disponibilidad.';
 

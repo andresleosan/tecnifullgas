@@ -17,7 +17,7 @@ export default function Hero() {
               Servicio técnico a domicilio
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight text-white leading-[1.08]">
-              Reparación de gas con <span className="text-tf-accent">Garantía</span> en Medellín
+              Técnico de gas con <span className="text-tf-accent">garantía</span> en Medellín
             </h1>
             <p className="text-lg sm:text-xl text-white/[0.85] mt-8 leading-relaxed max-w-xl mx-auto lg:mx-0">
               Servicio técnico a domicilio para calentadores y estufas de todas las marcas.

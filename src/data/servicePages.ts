@@ -78,10 +78,10 @@ export const SERVICE_PAGES: ServicePageData[] = [
     id: 'estufas',
     title: 'Reparación de estufas a gas en Medellín | Tecni Full Gas',
     description:
-      'Reparación y mantenimiento de estufas a gas de cualquier marca en Medellín y el área metropolitana. Servicio a domicilio y consultas por WhatsApp.',
+      'Reparación y mantenimiento de estufas a gas a domicilio en Medellín y el Valle de Aburrá. Revisamos hornillas, encendido y horno. Consulta por WhatsApp.',
     heading: 'Reparación de estufas a gas en Medellín',
     intro:
-      'Atendemos la reparación y el mantenimiento de estufas a gas de cualquier marca. Visitamos tu domicilio en Medellín y el área metropolitana para revisar el equipo y definir el trabajo que necesita.',
+      '¿Tu estufa a gas no enciende, falla una hornilla o el horno dejó de funcionar? Revisamos estufas de cualquier marca a domicilio en Medellín y el Valle de Aburrá. Consulta por WhatsApp el costo de la visita.',
     image: '/img/servicios-webp/Estufas.webp',
     imageAlt: 'Estufa a gas con hornillas y horno en una cocina',
     imageWidth: 1952,
